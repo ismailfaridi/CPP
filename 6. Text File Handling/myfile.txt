@@ -1,0 +1,5 @@
+Name	Salary	Department
+Ismail	12000	Sales
+Rehmat	15000	HR
+Adnan	13000	IT
+Afzal	11500	Marketing
