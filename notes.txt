@@ -1,0 +1,27 @@
+fflush(stdin); // clear input buffer
+Tab -> \t
+
+Compare String -> strcmp()
+strcmp() return 0 if strings are equal, return >0 if the first non-matching character in str1 is greater (in ASCII) than that of str2, return 0< f the first non-matching character in str1 is lower (in ASCII) than that of str2.
+
+# Character Array need 1 more space the no of character to store null character \0.
+# Function and Arrays: Default calling mechanism is Call-By-Reference. If we pass x[3] it is Call-By-Value. Name of the array has address of the mem location where it starts.
+
+Passing pointer to function is by default Call-by-Reference.
+We can subtract (Distance b/w two elements) two pointers but can't add.
+
+char x[]="text"; // x is a const pointer, and can't be assigned any other string.
+char *x = "text"; // x is a pinter to string, and can be assigned any other string.
+
+Pointer to Pointer (**ptr) store address of the other pointer only. ***p store address of **p only.
+    int **ptr = &array; // Illegal
+    int **ptr = &ptr; // Legal
+
+#include <ctype.h>  // Character handling library toupper() islower() isdigit() isspace() ispunct(), it accept single character
+#include <stdio.h>  // getchar() -> read single character from standard input i.e. keyboard
+#include <string.h> // String Functions strcmp(), strncmp(), strcpy(), strncpy(), strcat(), strncat(), strlen()
+
+atoi() function (converts the string nptr to int)
+
+
+ cin.ignore(); // Clear the input buffer to avoid conflict b/w cin and getline
